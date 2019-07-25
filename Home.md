@@ -4,7 +4,6 @@ The attached aia files are calendar examples that can be used on App Inventor an
 
 Below you will find the steps to use these files with Thunkable Classic:
 
-Here are the steps to follow:
 1. Log in or create an account on app.thunkable.com
 2. Upload the aia file see screenshot
 ![AIA File Upload](https://github.com/TheAliTwins/Clndrs/blob/master/upload%20aia.png)
